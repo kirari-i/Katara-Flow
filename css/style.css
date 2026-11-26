@@ -1,0 +1,153 @@
+:root {
+      --kf: #0a6e7c;
+      --kf-dark: #08525c;
+      --kf-soft: #e6f7f5;
+      --line: #e5e7eb;
+      --muted: #64748b;
+    }
+  
+   /*css for register */ 
+    body { background: #f1f5f9; font-family: system-ui, -apple-system, sans-serif; color: #0f172a; }
+    
+    .wire-nav {
+      position: sticky; top: 0; z-index: 100;
+      background: #0f172a; color: #fff;
+      padding: 12px 20px;
+      display: flex; flex-wrap: wrap; gap: 8px; align-items: center;
+    }
+    .wire-nav .brand { font-weight: 800; margin-right: 16px; letter-spacing: -0.3px; }
+    .wire-nav a {
+      color: #94a3b8; text-decoration: none; font-size: 13px; font-weight: 600;
+      padding: 6px 12px; border-radius: 8px;
+    }
+    .wire-nav a:hover, .wire-nav a.active { background: #1e293b; color: #fff; }
+   
+    .header {
+      background:
+        linear-gradient(135deg, rgba(10, 110, 124, 0.88), rgba(8, 82, 92, 0.88)),
+        url("../img/background-logo.jpg") center 54% / cover no-repeat;
+      color: #fff; padding: 14px 20px; min-height: 76px;
+      display: flex; justify-content: space-between; align-items: center;
+    }
+    .header .logo { display: flex; align-items: center; }
+    .header .logo img { height: 48px; width: auto; object-fit: contain; }
+    .userbar {
+      display: flex; justify-content: flex-end; align-items: center; gap: 16px;
+      min-height: 44px; padding: 8px 20px;
+      background: var(--kf-dark); color: #fff; font-size: 14px;
+    }
+    .kf-userbar a { color: #fff; font-weight: 600; text-decoration: none; }
+    .kf-userbar a:hover { text-decoration: underline; }
+    .status-badge {
+      font-size: 12px; font-weight: 700; padding: 4px 10px; border-radius: 999px;
+    }
+    .status-Reported { background: #fef3c7; color: #92400e; }
+    .status-InProgress { background: #dbeafe; color: #1e40af; }
+    .status-Resolved { background: #d1fae5; color: #065f46; }
+
+   /*css for register */
+    .btn-kf { background: var(--kf); color: #fff; border: none; font-weight: 600; }
+    .btn-kf:hover { background: var(--kf-dark); color: #fff; }
+    
+    .btn-outline-kf { border: 1px solid var(--kf); color: var(--kf); background: transparent; font-weight: 600; }
+    .stat-card { border-left: 4px solid var(--kf); background: #fff; }
+    .timeline { position: relative; padding-left: 20px; }
+    .timeline::before {
+      content: ''; position: absolute; left: 5px; top: 6px; bottom: 6px;
+      width: 2px; background: #cbd5e1;
+    }
+    .timeline-item { position: relative; padding-bottom: 16px; }
+    .timeline-item::before {
+      content: ''; position: absolute; left: -18px; top: 5px;
+      width: 10px; height: 10px; border-radius: 50%;
+      background: var(--kf); border: 2px solid #fff; box-shadow: 0 0 0 2px var(--kf);
+    }
+    table th { font-size: 11px; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); }
+    
+   /*css for register */
+    .form-label { font-size: 13px; font-weight: 600; }
+
+    /* Login page */
+    .auth-page {
+      min-height: 100vh;
+      background: linear-gradient(135deg, #effafa 0%, #f8fafc 100%);
+    }
+
+    .auth-layout {
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+    }
+
+    .auth-card {
+      width: 100%;
+      max-width: 420px;
+      padding: 40px;
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      box-shadow: 0 18px 50px rgba(15, 23, 42, 0.12);
+    }
+
+    .auth-brand {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      margin-bottom: 28px;
+      color: var(--kf);
+      font-size: 22px;
+      font-weight: 800;
+    }
+
+    .auth-brand img {
+      display: block;
+      width: 190px;
+      max-width: 100%;
+      height: auto;
+      border-radius: 6px;
+    }
+
+    .auth-card h1 {
+      margin: 0 0 8px;
+      text-align: center;
+      font-size: 28px;
+      font-weight: 800;
+    }
+
+    .auth-description {
+      margin-bottom: 24px;
+      text-align: center;
+      color: var(--muted);
+    }
+
+    .auth-card .form-control {
+      min-height: 46px;
+    }
+
+    .auth-card .btn-kf {
+      min-height: 46px;
+      margin-top: 4px;
+    }
+
+    .auth-footer {
+      margin: 20px 0 0;
+      text-align: center;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .auth-footer a {
+      color: var(--kf);
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .auth-footer a:hover {
+      text-decoration: underline;
+    }
+  
+
+    .userbar a { color: #fff; font-weight: 600; text-decoration: none; }
+    .userbar a:hover { text-decoration: underline; }
